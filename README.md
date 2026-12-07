@@ -10,7 +10,8 @@
 
 # Indonesia in One Line
 
-Entry for the make.fun bounty **"Indonesia in One Line"** — one line (max 280 characters) promoting Indonesia so people want to book a ticket.
+Entry for the make.fun bounty **"Indonesia in One Line"** — one line (max 280
+characters) promoting Indonesia so people want to book a ticket.
 
 ## The line
 
